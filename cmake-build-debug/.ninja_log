@@ -1,0 +1,4 @@
+# ninja log v5
+13	2306	7963451628900044	build.ninja	a0138092f38c0021
+3	1974	7963451654204258	CMakeFiles/untitled.dir/csvfilereader.c.obj	76cb7e87ce977a81
+28	1980	7963451654258274	CMakeFiles/untitled.dir/main.c.obj	a2d542b7d1972499
