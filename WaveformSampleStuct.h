@@ -3,8 +3,8 @@
 //
 /*Define a WaveformSample struct - create a header file (.h) that holds all
  * 8 fields for a single row of the CSV.*/
-#ifndef UNTITLED_HEADER_H
-#define UNTITLED_HEADER_H
+#ifndef UNTITLED_WAVEFORMSAMPLESTUCT_H
+#define UNTITLED_WAVEFORMSAMPLESTUCT_H
 
 typedef struct{
     double timestamp;
@@ -16,6 +16,5 @@ typedef struct{
     double power_factor;
     double thd_percent;
 }WaveformSample;
-// Function prototype
-WaveformSample* loadCSV(const char* filename,int *count);
-#endif //UNTITLED_HEADER_H
+
+#endif //UNTITLED_WAVEFORMSAMPLESTUCT_H

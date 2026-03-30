@@ -3,4 +3,8 @@ project(untitled C)
 
 set(CMAKE_C_STANDARD 99)
 
-add_executable(untitled main.c header.h "csvfilereader.cpp" "csvfilereader.h")
+add_executable(untitled
+        main.c
+        io.c
+        waveform.c
+        )
