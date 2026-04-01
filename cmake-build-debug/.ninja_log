@@ -1,12 +1,13 @@
 # ninja log v5
-3	2046	7964121698293253	build.ninja	a0138092f38c0021
-474	2270	7963484825535286	CMakeFiles/untitled.dir/csvfilereader.c.obj	76cb7e87ce977a81
-83	2858	7964058701065486	CMakeFiles/untitled.dir/main.c.obj	a2d542b7d1972499
-352	1561	7963636428512609	CMakeFiles/untitled.dir/FileIODataLoader.c.obj	99836561f13efeff
-2860	3781	7964058710337176	untitled.exe	653614a490eea9b6
-374	1577	7963636428701779	CMakeFiles/untitled.dir/DynamicMemoryAllocation.c.obj	16e839a21d8989f8
-2	1231	7964121698293253	build.ninja	a0138092f38c0021
+2	1231	7967685662381518	build.ninja	a0138092f38c0021
 65	1202	7964121712612914	CMakeFiles/untitled.dir/io.c.obj	497806c374f3c407
-48	1209	7964121712693907	CMakeFiles/untitled.dir/waveform.c.obj	dcce1f0be2c23f4a
+474	2270	7963484825535286	CMakeFiles/untitled.dir/csvfilereader.c.obj	76cb7e87ce977a81
 95	1213	7964121712734118	CMakeFiles/untitled.dir/main.c.obj	a2d542b7d1972499
 1213	2014	7964121720708740	untitled.exe	7bc92652940a00d
+352	1561	7963636428512609	CMakeFiles/untitled.dir/FileIODataLoader.c.obj	99836561f13efeff
+48	1209	7964121712693907	CMakeFiles/untitled.dir/waveform.c.obj	dcce1f0be2c23f4a
+374	1577	7963636428701779	CMakeFiles/untitled.dir/DynamicMemoryAllocation.c.obj	16e839a21d8989f8
+5	1667	7967685662381518	build.ninja	a0138092f38c0021
+269	2340	7967685688711243	CMakeFiles/untitled.dir/waveform.c.obj	dcce1f0be2c23f4a
+74	2348	7967685688733697	CMakeFiles/untitled.dir/main.c.obj	a2d542b7d1972499
+296	2364	7967685688925799	CMakeFiles/untitled.dir/io.c.obj	497806c374f3c407

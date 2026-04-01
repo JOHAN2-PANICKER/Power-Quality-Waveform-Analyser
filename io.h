@@ -9,6 +9,7 @@
 
 WaveformSample*loadCSV(const char*filename, int *count);
 int writeResults(const char *filename, const WaveformReport *report);
+int writeRawData(const char *filename, const WaveformSample *samples, int count);
 
 
 #endif //UNTITLED_IO_H
